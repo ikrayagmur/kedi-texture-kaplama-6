@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/ders6.dir/ders6.c.o  -o ders6  -lglfw3 -lGLESv2 -ldl -lpthread -lm 
